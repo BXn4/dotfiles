@@ -10,6 +10,7 @@ local s = "SUPER"
 -- sw = Screenshot Window
 -- cp = ColorPicker
 -- vn = VNC
+-- ve = VectorEditor
 
 local tm = "kitty"
 local ed = "zeditor"
@@ -20,6 +21,7 @@ local sr = "hyprshot -m region -o /home/" .. os.getenv("USER") .. "/Pictures/Scr
 local sw = "hyprshot -m window -o /home/" .. os.getenv("USER") .. "/Pictures/Screenshots"
 local cp = "hyprpicker -a"
 local vn = "vncviewer"
+local ve = "inkscape"
 
 -- Apps
 hl.bind(s .. " + T", hl.dsp.exec_cmd(tm))
@@ -31,6 +33,7 @@ hl.bind(s .. " + PRINT", hl.dsp.exec_cmd(sr))
 hl.bind(s .. " + ALT + PRINT", hl.dsp.exec_cmd(sw))
 hl.bind(s .. " + R", hl.dsp.exec_cmd(cp))
 hl.bind(s .. " + V", hl.dsp.exec_cmd(vn))
+hl.bind(s .. " + I", hl.dsp.exec_cmd(ve))
 
 -- Window stuffs
 hl.bind(s .. " + Q", hl.dsp.window.close())
